@@ -1,0 +1,71 @@
+﻿Account Holder Name:,The Insights Solution,,,,,
+Phone Number:,09425320949,,,,,
+NRC/Passport Number:,https://arkarpro.github.io/tis/,,,,,
+Account Type:,KBZPay Customer Account,,,,,
+Time Period:,From 01-12-2025 00:00:00 To 31-12-2025 23:59:59,,,,,
+   Transaction Date & Time,         Tm_Ref_No,               Detailed Description,Notes,        Credit,       Debit,         Balance
+,,          Opening Balance,,,,"     50,000.00"
+     02-12-2025 07:27:51,       01003988031901201663,Customer Deposit from Bank Account to 959*********;Customer Deposit from Bank Account from MM,Working Capital Deposit from Main Bank Account,"       50,000.00",    -0.00,"     100,000.00"
+     02-12-2025 07:28:42,       01003988001901218510,P2P Transfer to 959*********;P2P Transfer from 959*********,Owner Drawings - Profit Distribution,       0.00,"    -100,000.00",     0.00
+     03-12-2025 11:11:20,       01003989041949003134,Customer Deposit from Bank Account to 959*********;Customer Deposit from Bank Account from MM,Working Capital Deposit from Main Bank Account,"       40,000.00",    -0.00,"     40,000.00"
+     03-12-2025 11:11:51,       01003989061949021426,P2P Transfer to 959*********;P2P Transfer from 959*********,General Office Operating Expenses,       0.00,"    -40,000.00",     0.00
+     03-12-2025 11:15:10,       01003989091949154569,P2P Transfer to 959*********;P2P Transfer from 959*********,Course Fee - Excel for Business Management,"       40,000.00",    -0.00,"     40,000.00"
+     04-12-2025 19:58:32,       01003990090010874729,Customer Withdraw to Bank Account to MM;Customer Withdraw to Bank Account from 959*********,Transfer to Company Main Bank Account,       0.00,"    -40,000.00",     0.00
+     06-12-2025 15:14:40,       01003992040077852584,P2P Transfer to 959*********;P2P Transfer from 959*********,Course Materials & Learning Resources,"       5,000.00",    -0.00,"     5,000.00"
+     06-12-2025 17:47:43,       01003992090084062009,Customer Deposit from Bank Account to 959*********;Customer Deposit from Bank Account from MM,Working Capital Deposit from Main Bank Account,"       95,000.00",    -0.00,"     100,000.00"
+     06-12-2025 17:48:08,       01003992080084077058,P2P Transfer to 959*********;P2P Transfer from 959*********,Owner Drawings - Profit Distribution,       0.00,"    -100,000.00",     0.00
+     06-12-2025 23:30:33,       01003992040096860794,P2P Transfer to 959*********;P2P Transfer from 959*********,Course Fee - Excel for Business Management,"       40,000.00",    -0.00,"     40,000.00"
+     07-12-2025 21:58:40,       01003993000133666890,Customer Deposit from Bank Account to 959*********;Customer Deposit from Bank Account from MM,Working Capital Deposit from Main Bank Account,"       160,000.00",    -0.00,"     200,000.00"
+     07-12-2025 21:59:06,       01003993020133684372,P2P Transfer to 959*********;P2P Transfer from 959*********,Transfer to Main Bank Account,       0.00,"    -200,000.00",     0.00
+     11-12-2025 11:16:23,       01003997070262476657,Customer Deposit from Bank Account to 959*********;Customer Deposit from Bank Account from MM,Working Capital Deposit from Main Bank Account,"       300,000.00",    -0.00,"     300,000.00"
+     11-12-2025 11:16:48,       01003997060262497206,P2P Transfer to 959*********;P2P Transfer from 959*********,Petty Cash Replenishment for Daily Operations,       0.00,"    -300,000.00",     0.00
+     12-12-2025 10:28:44,       01003998080299168368,Customer Deposit from Bank Account to 959*********;Customer Deposit from Bank Account from MM,Working Capital Deposit from Main Bank Account,"       68,000.00",    -0.00,"     68,000.00"
+     12-12-2025 10:29:14,       01003998030299186513,P2P Transfer to 959*********;P2P Transfer from 959*********,IT Equipment - Data Lab Hardware,       0.00,"    -68,000.00",     0.00
+     13-12-2025 09:15:56,       01003999020335223642,Customer Deposit from Bank Account to 959*********;Customer Deposit from Bank Account from MM,Working Capital Deposit from Main Bank Account,"       200,000.00",    -0.00,"     200,000.00"
+     13-12-2025 09:16:46,       01003999080335253518,P2P Transfer to 959*********;P2P Transfer from 959*********,Petty Cash Replenishment for Daily Operations,       0.00,"    -200,000.00",     0.00
+     13-12-2025 15:00:54,       01003999090348405509,Customer Deposit from Bank Account to 959*********;Customer Deposit from Bank Account from MM,Working Capital Deposit from Main Bank Account,"       6,000.00",    -0.00,"     6,000.00"
+     13-12-2025 15:01:27,       01003999080348423768,P2P Transfer to 959*********;P2P Transfer from 959*********,General Office Operating Expenses,       0.00,"    -6,000.00",     0.00
+     14-12-2025 08:20:31,       01004000000372253710,P2P Transfer to 959*********;P2P Transfer from 097********,Course Fee - Excel for Business Management,"       50,000.00",    -0.00,"     50,000.00"
+     14-12-2025 12:31:13,       01004000080381090088,Customer Withdraw to Bank Account to MM;Customer Withdraw to Bank Account from 959*********,Transfer to Company Main Bank Account,       0.00,"    -50,000.00",     0.00
+     14-12-2025 12:38:57,       01004000090381412059,Customer Deposit from Bank Account to 959*********;Customer Deposit from Bank Account from MM,Working Capital Deposit from Main Bank Account,"       19,600.00",    -0.00,"     19,600.00"
+     14-12-2025 12:39:18,       01004000070381415937,P2P Transfer to 959*********;P2P Transfer from 959*********,Office Facility Repair & Maintenance,       0.00,"    -19,600.00",     0.00
+     15-12-2025 08:46:55,       01004001030411455193,P2P Transfer to 959*********;P2P Transfer from 094********,Course Materials & Video Tutorials,"       15,000.00",    -0.00,"     15,000.00"
+     15-12-2025 13:30:13,       01004001000423125990,Customer Deposit from Bank Account to 959*********;Customer Deposit from Bank Account from MM,Working Capital Deposit from Main Bank Account,"       12,500.00",    -0.00,"     27,500.00"
+     15-12-2025 13:32:48,       01004001050423238265,P2P Transfer to 959*********;P2P Transfer from 959*********,Owner Drawings - Profit Distribution,       0.00,"    -27,500.00",     0.00
+     16-12-2025 20:43:48,       01004002040482229104,P2P Transfer to 959*********;P2P Transfer from 959*********,Course Fee - Excel for Business Management,"       50,000.00",    -0.00,"     50,000.00"
+     17-12-2025 18:04:31,       01004003090514248379,P2P Transfer to 959*********;P2P Transfer from 959*********,General Office Operating Expenses,       0.00,"    -6,000.00","     44,000.00"
+     17-12-2025 22:51:53,       01004003030525435513,P2P Transfer to 959*********;P2P Transfer from 959*********,Course Fee - Excel for Business Management,"       50,000.00",    -0.00,"     94,000.00"
+     18-12-2025 15:14:30,       01004004070546640657,OnlinePayment for BuyAirtime,Mobile Airtime & Telecom Expenses,       0.00,"    -2,000.00","     92,000.00"
+     18-12-2025 22:50:59,       01004004040564480304,P2P Transfer to 959*********;P2P Transfer from 959*********,Course Fee - Excel for Business Management,"       50,000.00",    -0.00,"     142,000.00"
+     18-12-2025 23:06:09,       01004004000564759050,Customer Withdraw to Bank Account to MM;Customer Withdraw to Bank Account from 959*********,Transfer to Company Main Bank Account,       0.00,"    -142,000.00",     0.00
+     19-12-2025 12:18:08,       01004005090578322379,Customer Deposit from Bank Account to 959*********;Customer Deposit from Bank Account from MM,Working Capital Deposit from Main Bank Account,"       200,000.00",    -0.00,"     200,000.00"
+     19-12-2025 12:18:32,       01004005040578340064,P2P Transfer to 959*********;P2P Transfer from 959*********,Petty Cash Replenishment for Daily Operations,       0.00,"    -200,000.00",     0.00
+     19-12-2025 12:39:34,       01004005070579183487,Customer Deposit from Bank Account to 959*********;Customer Deposit from Bank Account from MM,Working Capital Deposit from Main Bank Account,"       10,000.00",    -0.00,"     10,000.00"
+     19-12-2025 12:40:03,       01004005030579208063,Customer Deposit from Bank Account to 959*********;Customer Deposit from Bank Account from MM,Working Capital Deposit from Main Bank Account,"       3,000.00",    -0.00,"     13,000.00"
+     19-12-2025 12:40:34,       01004005050579223575,P2P Transfer to 959*********;P2P Transfer from 959*********,Staff First Aid & Healthcare Welfare,       0.00,"    -13,000.00",     0.00
+     20-12-2025 22:12:46,       01004006030639374153,P2P Transfer to 959*********;P2P Transfer from 959*********,Course Fee - Excel for Business Management,"       50,000.00",    -0.00,"     50,000.00"
+     21-12-2025 13:33:38,       01004007000656559270,P2P Transfer to 959*********;P2P Transfer from 959*********,Course Fee - Excel for Business Management,"       50,000.00",    -0.00,"     100,000.00"
+     21-12-2025 17:07:08,       01004007020664458372,P2P Transfer to 959*********;P2P Transfer from 959*********,Transfer to Main Bank Account,       0.00,"    -100,000.00",     0.00
+     22-12-2025 19:44:37,       01004008070711026597,Customer Deposit from Bank Account to 959*********;Customer Deposit from Bank Account from MM,Working Capital Deposit from Main Bank Account,"       150,000.00",    -0.00,"     150,000.00"
+     22-12-2025 19:45:05,       01004008080711047648,P2P Transfer to 959*********;P2P Transfer from 959*********,Petty Cash Replenishment for Daily Operations,       0.00,"    -150,000.00",     0.00
+     23-12-2025 23:00:09,       01004009040755360664,P2P Transfer to 959*********;P2P Transfer from 094********,Course Fee - Excel for Business Management,"       50,000.00",    -0.00,"     50,000.00"
+     25-12-2025 08:58:09,       01004011080800016558,P2P Transfer to 959*********;P2P Transfer from 099********,Course Fee - Power BI Masterclass,"       200,000.00",    -0.00,"     250,000.00"
+     26-12-2025 21:20:30,       01004012020866862112,Customer Withdraw to Bank Account to MM;Customer Withdraw to Bank Account from 959*********,Transfer to Company Main Bank Account,       0.00,"    -250,000.00",     0.00
+     27-12-2025 18:32:04,       01004013090897059919,P2P Transfer to 959*********;P2P Transfer from 959*********,Course Materials & Video Tutorials,"       15,000.00",    -0.00,"     15,000.00"
+     28-12-2025 10:47:04,       01004014060916233066,Customer Withdraw to Bank Account to MM;Customer Withdraw to Bank Account from 959*********,Transfer to Company Main Bank Account,       0.00,"    -15,000.00",     0.00
+     28-12-2025 10:49:00,       01004014060916303146,P2P Transfer to 959*********;P2P Transfer from 959*********,Course Fee - Power Query Automation,"       175,000.00",    -0.00,"     175,000.00"
+     28-12-2025 10:54:50,       01004014070916505857,Customer Withdraw to Bank Account to MM;Customer Withdraw to Bank Account from 959*********,Transfer to Company Main Bank Account,       0.00,"    -175,000.00",     0.00
+     29-12-2025 18:36:39,       01004015040972471664,P2P Transfer to 959*********;P2P Transfer from 959*********,Corporate Training & Consulting Revenue,"       650,000.00",    -0.00,"     650,000.00"
+     30-12-2025 10:22:50,       01004016010991341451,P2P Transfer to 099********;P2P Transfer from 959*********,Petty Cash Replenishment for Daily Operations,       0.00,"    -15,000.00","     635,000.00"
+     30-12-2025 15:15:27,       01004016021003488752,Customer Withdraw to Bank Account to MM;Customer Withdraw to Bank Account from 959*********,Owner Drawings - Profit Distribution,       0.00,"    -635,000.00",     0.00
+     30-12-2025 15:22:59,       01004016061003786906,P2P Transfer to 959*********;P2P Transfer from 959*********,Course Fee - Excel for Business Management,"       50,000.00",    -0.00,"     50,000.00"
+     31-12-2025 06:45:50,       01004017091025687159,P2P Transfer to 959*********;P2P Transfer from 959*********,Course Materials & Video Tutorials,"       10,000.00",    -0.00,"     60,000.00"
+     31-12-2025 18:32:18,       01004017041054221224,Customer Deposit from Bank Account to 959*********;Customer Deposit from Bank Account from MM,Working Capital Deposit from Main Bank Account,"       60,000.00",    -0.00,"     120,000.00"
+     31-12-2025 18:34:04,       01004017001054307660,P2P Transfer to 959*********;P2P Transfer from 959*********,Owner Drawings - Profit Distribution,       0.00,"    -110,000.00","     10,000.00"
+,,          Closing Balance,,,,"     10,000.00"
+,,          Credit Total,,"      2,924,100.00",,
+,,          Debit Total,,,"    -2,964,100.00",
+,,,,,,
+Thank you for using KBZPay,,,,,,
+Customers are responsible for verifying the accuracy of transaction records. Please immediately report to KBZPay if any discrepancies found on your statement.,,,,,,
+This is a auto-generated document and no further signature is required.,,,,,,

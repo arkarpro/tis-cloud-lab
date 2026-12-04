@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2.1: Mastering CSV Data Imports</title>
+    <style>
+        /* Smooth Scrolling */
+        html { scroll-behavior: smooth; }
+
+        /* Anti-Copy System */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, 'Pyidaungsu', 'Myanmar Text';
+            line-height: 1.8;
+            color: #333;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 40px 20px;
+            -webkit-user-select: none; 
+            -moz-user-select: none; 
+            -ms-user-select: none; 
+            user-select: none; 
+        }
+
+        /* Layout & Containers */
+        .main-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+            border-top: 6px solid #1E3A8A; 
+            overflow: hidden;
+            padding-bottom: 50px;
+        }
+
+        .header-section {
+            text-align: center;
+            padding: 40px 30px 20px 30px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: #e0e7ff;
+            color: #1E3A8A;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .main-title { font-size: 30px; font-weight: 800; color: #1e293b; margin: 0 0 15px 0; }
+        .sub-title { font-size: 16px; color: #64748b; max-width: 850px; margin: 0 auto; }
+
+        /* Nav Pills */
+        .nav-pills {
+            display: flex; justify-content: center; gap: 12px; margin-top: 30px; flex-wrap: wrap;
+        }
+        .nav-pill {
+            background-color: #ffffff; border: 1px solid #cbd5e1; padding: 8px 18px;
+            border-radius: 25px; font-size: 14px; font-weight: 600; color: #334155;
+            text-decoration: none; box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            transition: all 0.2s ease;
+        }
+        .nav-pill:hover { background-color: #1E3A8A; color: #ffffff; border-color: #1E3A8A; }
+
+        /* Steps Styling */
+        .step-container { padding: 0 40px; margin-top: 40px; }
+        .section-target { scroll-margin-top: 40px; }
+
+        .step-card {
+            background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px;
+            margin-bottom: 30px; box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+            overflow: hidden; cursor: pointer; transition: transform 0.2s;
+        }
+        .step-card:hover { transform: translateY(-3px); box-shadow: 0 10px 15px rgba(0,0,0,0.05); }
+
+        .border-blue { border-left: 6px solid #3b82f6; } 
+        .border-orange { border-left: 6px solid #f97316; } 
+        .border-purple { border-left: 6px solid #8b5cf6; } 
+        .border-green { border-left: 6px solid #10b981; } 
+
+        .step-header {
+            padding: 20px 25px; font-size: 20px; font-weight: 700; color: #0f172a;
+            background-color: #f8fafc; border-bottom: 1px solid #e2e8f0; display: flex; align-items: center; gap: 12px;
+        }
+
+        .step-body { padding: 25px; }
+        .sub-step { background-color: #f8fafc; padding: 20px 25px; border-radius: 8px; margin-bottom: 15px; border: 1px solid #e2e8f0; }
+        
+        /* Code Blocks */
+        .mcode-box {
+            background-color: #1e1e1e; color: #d4d4d4; padding: 18px; border-radius: 8px;
+            font-family: 'Courier New', Courier, monospace; overflow-x: auto;
+            margin: 15px 0; border-left: 4px solid #3b82f6; font-size: 14.5px; line-height: 1.6;
+        }
+        .mcode-comment { color: #6a9955; font-style: italic; }
+        .mcode-func { color: #dcdcaa; } 
+        .mcode-str { color: #ce9178; } 
+
+        .highlight-text { font-weight: bold; color: #1E3A8A; }
+        .alert-text { font-weight: bold; color: #b91c1c; }
+        
+        .footer-link {
+            text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid #e2e8f0;
+        }
+        .footer-link a { color: #1E3A8A; text-decoration: none; font-weight: bold; }
+        .footer-link a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+<div class="main-container">
+    
+    <div class="header-section">
+        <div class="badge">POWER QUERY AUTOMATION</div>
+        <h1 class="main-title">2.1: Mastering CSV Data Imports</h1>
+        <p class="sub-title">လုပ်ငန်းသုံး စနစ်အများစု (ERP, SAP, Web Systems) မှ Download ရယူလိုက်သော ဖိုင်အများစုသည် <strong>CSV (Comma-Separated Values)</strong> Format ဖြင့် ထွက်ပေါ်လာလေ့ရှိပါသည်။ ယနေ့ သင်ခန်းစာတွင် Messy ဖြစ်နေသော CSV ဖိုင်တစ်ခုကို Data Flow အတွင်းသို့ မည်သို့ စနစ်တကျ ချိတ်ဆက်၍ Automated Clean-up လုပ်မည်ကို အသေးစိတ် လေ့လာကြပါမည်။</p>
+
+        <div class="nav-pills">
+            <a href="#step1" class="nav-pill">🔗 1. CSV Connection</a>
+            <a href="#step2" class="nav-pill">🧹 2. Dynamic Cleaning</a>
+            <a href="#step3" class="nav-pill">🛡️ 3. Data Type & Locale</a>
+            <a href="#step4" class="nav-pill">⚙️ 4. Automated Load</a>
+        </div>
+    </div>
+
+    <div class="step-container">
+
+        <div id="step1" class="section-target">
+            <div class="step-card border-blue" onclick="window.open('https://arkarpro.github.io/tis/', '_blank')">
+                <div class="step-header"><span>🔗</span> အဆင့် (၁) - Data Source ချိတ်ဆက်ခြင်း (The Connection)</div>
+                <div class="step-body">
+                    <p>Report ဖန်တီးမည့် Excel ဖိုင် (အသစ် သို့မဟုတ် ရှိပြီးသား) ကို ဖွင့်ပါ။ (Copy-Paste လုံးဝ မလုပ်ပါ)။</p>
+                    <ul>
+                        <li>Menu Bar မှ <strong>Data &gt;&gt; Get Data &gt;&gt; From File &gt;&gt; From Text/CSV</strong> ကို အဆင့်ဆင့် နှိပ်ပါ။</li>
+                        <li>ဖိုင်ရှာဖွေမည့် (Browse) Box ပေါ်လာပါက မိမိချိတ်ဆက်လိုသော CSV ဖိုင်ရှိရာ လမ်းကြောင်းကို ရွေးချယ်ပေးလိုက်ပါ။</li>
+                        <li>အချက်အလက်များကို ချက်ချင်း Load မလုပ်သေးဘဲ၊ ပြင်ဆင်မှုများ ပြုလုပ်ရန် <strong>"Transform Data"</strong> ကို နှိပ်ပြီး Power Query Editor ထဲသို့ ဝင်ရောက်ပါ။</li>
+                    </ul>
+                    <div class="sub-step">
+                        <strong>🤖 Robotic Mode Action (M-Code ကို နားလည်ခြင်း):</strong>
+                        <p>ဤအဆင့်တွင် စက်မှ အောက်ပါ M-Code ကို အလိုအလျောက် ရေးသားပေးသွားပါမည်။ M-Code သည် CSV ကို ဖတ်ရာတွင် <code>Delimiter=","</code> (ကော်မာဖြင့် ဖြတ်ခြင်း) နှင့် <code>Encoding=65001</code> (UTF-8 ဖြင့် ဖတ်သဖြင့် မြန်မာစာကဲ့သို့ Unicode များ မှန်ကန်စေခြင်း) ကို အလိုအလျောက် သိရှိပါသည်။</p>
+                        <div class="mcode-box">
+<span class="mcode-comment">// သတ်မှတ်ထားသော လမ်းကြောင်းမှ CSV ဖိုင်ကို တိုက်ရိုက်လှမ်းခေါ်ခြင်း</span>
+= <span class="mcode-func">Csv.Document</span>(<span class="mcode-func">File.Contents</span>(<span class="mcode-str">"C:\Users\arkarlinn\OneDrive\PQ_Automation\01. Data\01. sales csv\01. sales_Jan_23.csv"</span>),[Delimiter=<span class="mcode-str">","</span>, Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.None])
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="step2" class="section-target">
+            <div class="step-card border-orange" onclick="window.open('https://arkarpro.github.io/tis/', '_blank')">
+                <div class="step-header"><span>🧹</span> အဆင့် (၂) - မလိုအပ်သော အမှိုက်များ ရှင်းလင်းခြင်း (Dynamic Cleaning)</div>
+                <div class="step-body">
+                    <p>စနစ် (System) များမှ ဆွဲချလိုက်သော CSV ဖိုင်များတွင် ဇယားအချက်အလက် သီးသန့်မပါဝင်ဘဲ <strong>အပေါ်ဆုံးတွင် Report ခေါင်းစဉ်များ၊ Company အမည်များ</strong> နှင့် <strong>အောက်ခြေတွင် Footer များ (ဥပမာ - Page 1 of 1, Generated by System)</strong> စသည်တို့ ရောနှောပါဝင်လာတတ်ပါသည်။</p>
+                    
+                    <div class="sub-step">
+                        <strong>(က) Dynamic Filtering ဖြင့် အမှိုက်ရှင်းခြင်း (The Smart Way)</strong>
+                        <p>Remove Top Rows သို့မဟုတ် Remove Bottom Rows ကဲ့သို့ Hard-code လုပ်သော နည်းလမ်းများကို ရှောင်ကြဉ်ပါ။ စာကြောင်းအရေအတွက် အပြောင်းအလဲရှိလျှင် Error တက်နိုင်ပါသည်။</p>
+                        <ul>
+                            <li><strong>ဖြေရှင်းနည်း:</strong> အချက်အလက်အပြည့်စုံဆုံးဖြစ်ရမည့် အဓိက ကော်လံ (ဥပမာ - <code>Date</code> သို့မဟုတ် <code>Customer ID</code> ကော်လံ) ကို ရှာပါ။</li>
+                            <li>အဆိုပါ ကော်လံ၏ Filter Dropdown ကို နှိပ်ပြီး <strong><code>null</code> (ကွက်လပ်များ)</strong> နှင့် <strong>ခေါင်းစဉ်အပိုများ (Descriptions)</strong> ကို အမှန်ခြစ် ဖြုတ်၍ ဖယ်ရှားလိုက်ပါ။</li>
+                            <li>ဤနည်းလမ်းသည် ယခုအခြေအနေတွင်သာမက နောင်တစ်ချိန် ဖိုင်ပုံစံ အနည်းငယ်ပြောင်းသွားလျှင်တောင် အလိုအလျောက် မှန်ကန်စွာ ဆက်လက် အလုပ်လုပ်ပေးမည့် "Dynamic Method" ဖြစ်ပါသည်။</li>
+                        </ul>
+                    </div>
+
+                    <div class="sub-step">
+                        <strong>(ခ) Header များ နေရာချခြင်း</strong>
+                        <p>အပေါ်မှ အမှိုက်များ ရှင်းလင်းသွားပြီးနောက်၊ မိမိ အမှန်တကယ် လိုအပ်သော ကော်လံခေါင်းစဉ်များ (Headers) သည် Row နံပါတ် (၁) သို့ ရောက်ရှိလာမည် ဖြစ်သည်။ ထိုအခါ Home Tab မှ <strong>"Use First Row as Headers"</strong> ကို နှိပ်၍ အဆိုပါ Row 1 ကို ကော်လံခေါင်းစဉ်များအဖြစ် ရယူလိုက်ပါ။</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="step3" class="section-target">
+            <div class="step-card border-purple" onclick="window.open('https://arkarpro.github.io/tis/', '_blank')">
+                <div class="step-header"><span>🛡️</span> အဆင့် (၃) - Data Type စစ်ဆေးခြင်းနှင့် Locale ပြဿနာ ဖြေရှင်းခြင်း</div>
+                <div class="step-body">
+                    
+                    <div class="sub-step">
+                        <strong>(က) အလိုအလျောက် Data Type သတ်မှတ်ခြင်း</strong>
+                        <p>Data Preview တွင် Click တစ်ချက်နှိပ်၍ <code>Ctrl + A</code> ဖြင့် အားလုံးကို Select မှတ်ပါ။ <strong>Transform &gt;&gt; Detect Data Type</strong> ကို နှိပ်လိုက်ပါ။ Power Query မှ စာသား (Text)၊ ဂဏန်း (Number) များကို အလိုအလျောက် ခွဲခြားပေးပါလိမ့်မည်။</p>
+                    </div>
+
+                    <div class="sub-step">
+                        <strong>(ခ) သတိထားရမည့် Date Format များ (The "Using Locale" Secret)</strong>
+                        <p class="highlight-text">💡 နိုင်ငံတကာ Data များနှင့် အလုပ်လုပ်ရာတွင် Date (ရက်စွဲ) သည် အကြီးမားဆုံး ပြဿနာတစ်ခု ဖြစ်သည်။</p>
+                        <ul>
+                            <li>သင့်ကွန်ပျူတာ၏ Date Format သည် <strong>UK (DD/MM/YYYY)</strong> ဖြစ်နေပြီး၊ Download ဆွဲထားသော CSV ဖိုင်ပါ Date သည် <strong>US (MM/DD/YYYY)</strong> ဖြစ်နေပါက Error (သို့မဟုတ်) ရက်စွဲများ မှားယွင်းသွားပါမည်။</li>
+                            <li><strong>ဖြေရှင်းနည်း:</strong> ထိုသို့ကြုံတွေ့ပါက ရိုးရိုး Data Type မပြောင်းပါနှင့်။ Date ကော်လံကို <strong>Right Click &gt;&gt; Change Type &gt;&gt; Using Locale...</strong> ကို ရွေးချယ်ပါ။</li>
+                            <li>Data Type တွင် "Date" ကို ရွေး၍၊ Locale (Region) တွင် <strong>Data Source ၏ မူလနိုင်ငံ (ဥပမာ - English (Malaysia))</strong> ကို ရွေးချယ်ပေးရပါမည်။</li>
+                        </ul>
+                        <p>*(မှတ်ချက် - ပိုမိုရှုပ်ထွေးသော Date Format Error များကို Real World Data များ အသုံးပြု၍ နောက်လာမည့် သင်ခန်းစာများတွင် အသေးစိတ် ဆက်လက် လေ့ကျင့်သွားပါမည်)*</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div id="step4" class="section-target">
+            <div class="step-card border-green" onclick="window.open('https://arkarpro.github.io/tis/', '_blank')">
+                <div class="step-header"><span>⚙️</span> အဆင့် (၄) - Data Importing နှင့် Automated Flow စမ်းသပ်ခြင်း</div>
+                <div class="step-body">
+                    
+                    <p>အချက်အလက်များ သန့်စင်ပြီးပါက Excel သို့ ပြန်လည် ထုတ်ယူရန် <strong>Home &gt;&gt; Close &amp; Load &gt;&gt; Close &amp; Load To...</strong> ကို နှိပ်ပါ။</p>
+
+                    <div class="sub-step">
+                        <strong>📥 Import Options များ:</strong>
+                        <p>ယနေ့သင်ခန်းစာအတွက် <strong>"PivotTable Report"</strong> ကိုသာ ရွေးချယ်ပါမည်။ ဤသို့ပြုလုပ်ခြင်းဖြင့် Data အကြမ်းများကို Excel Sheet ပေါ်တွင် ဖြန့်မချဘဲ၊ မိမိကြည့်လိုသော အဖြေများကိုသာ (Memory သက်သာစွာဖြင့်) တိုက်ရိုက် ဆွဲထုတ်ကြည့်ရှုနိုင်မည် ဖြစ်သည်။</p>
+                    </div>
+
+                    <div class="sub-step">
+                        <strong>🏆 The TIS Automation Check (စမ်းသပ်ခြင်း)</strong>
+                        <p>PivotTable တွင် မိမိလိုချင်သော Report ပုံစံ နေရာချပြီးပါက၊ ကျွန်တော်တို့ တည်ဆောက်ထားသော "Robotic Mode" အလုပ်လုပ်/မလုပ် စမ်းသပ်ရပါမည်။</p>
+                        
+                        <p class="alert-text">🔬 လက်တွေ့ စမ်းသပ်ရန်:</p>
+                        <ul>
+                            <li>သင့်ကွန်ပျူတာထဲရှိ မူလ CSV ဖိုင် (01. sales_Jan_23.csv) ကို Notepad သို့မဟုတ် Excel ဖြင့် ဖွင့်ပါ။</li>
+                            <li>Data အသစ်အချို့ ထပ်ထည့်ကြည့်ပါ (သို့မဟုတ်) ရှိပြီးသား ဂဏန်းအချို့ကို ပြင်ကြည့်ပြီး Save လုပ်ပိတ်လိုက်ပါ။</li>
+                            <li>Report ဖန်တီးထားသော Excel သို့ ပြန်လာ၍ <strong>Data &gt;&gt; Refresh All</strong> (သို့မဟုတ် PivotTable ပေါ် Right-Click ထောက်၍ Refresh) ကို နှိပ်လိုက်ပါ။</li>
+                        </ul>
+                        <p>သင်၏ Report ပေါ်ရှိ ဂဏန်းများသည် Copy-Paste လုပ်စရာမလိုဘဲ <strong>အလိုအလျောက် Update</strong> ဖြစ်သွားသည်ကို မြင်တွေ့ရမည် ဖြစ်ပါသည်။</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+    
+    <div class="footer-link">
+        <a href="https://arkarpro.github.io/tis/" target="_blank">Built with "Robotic Mode" by The Insights Solution (TIS)</a>
+    </div>
+</div>
+
+</body>
+</html>

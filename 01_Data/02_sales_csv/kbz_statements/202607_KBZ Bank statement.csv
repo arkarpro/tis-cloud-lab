@@ -1,0 +1,58 @@
+﻿Account Holder Name:,The Insights Solution,,,,,
+Phone Number:,09425320949,,,,,
+NRC/Passport Number:,https://arkarpro.github.io/tis/,,,,,
+Account Type:,KBZPay Customer Account,,,,,
+Time Period:,From 01-07-2026 00:00:00 To 31-07-2026 23:59:59,,,,,
+   Transaction Date & Time,         Tm_Ref_No,               Detailed Description,Notes,        Credit,       Debit,         Balance
+,,          Opening Balance,,,,     0.00
+     01-07-2026 13:46:32,       01004199021155117082,P2P Transfer to 959*********;P2P Transfer from 959********,Corporate Consulting & Training Services,"       400,000.00",    -0.00,"     400,000.00"
+     01-07-2026 13:54:44,       01004199091155537539,Customer Withdraw to Bank Account to MM;Customer Withdraw to Bank Account from 959*********,Transfer to Company Main Bank Account,       0.00,"    -400,000.00",     0.00
+     01-07-2026 19:04:49,       01004199021172352732,Customer Deposit from Bank Account to 959*********;Customer Deposit from Bank Account from MM,Working Capital Deposit from Main Bank Account,"       57,000.00",    -0.00,"     57,000.00"
+     01-07-2026 19:05:22,       01004199071172391407,P2P Transfer to 959*********;P2P Transfer from 959*********,Staff Uniform & Office Maintenance Supplies,       0.00,"    -57,000.00",     0.00
+     01-07-2026 19:18:32,       01004199001173241020,Customer Deposit from Bank Account to 959*********;Customer Deposit from Bank Account from MM,Working Capital Deposit from Main Bank Account,"       52,000.00",    -0.00,"     52,000.00"
+     01-07-2026 19:19:30,       01004199081173297658,P2P Transfer to 959*********;P2P Transfer from 959*********,Owner Drawings - Profit Distribution,       0.00,"    -52,000.00",     0.00
+     01-07-2026 20:41:46,       01004199061178488176,Customer Deposit from Bank Account to 959*********;Customer Deposit from Bank Account from MM,Working Capital Deposit from Main Bank Account,"       51,000.00",    -0.00,"     51,000.00"
+     01-07-2026 20:42:40,       01004199041178533834,P2P Transfer to 959*********;P2P Transfer from 959*********,General Office Operating Expenses,       0.00,"    -51,000.00",     0.00
+     01-07-2026 21:15:19,       01004199071180355517,P2P Transfer to 959*********;P2P Transfer from 959*********,Course Fee - Power BI Masterclass,"       100,000.00",    -0.00,"     100,000.00"
+     01-07-2026 21:20:20,       01004199001180615800,Customer Withdraw to Bank Account to MM;Customer Withdraw to Bank Account from 959*********,Transfer to Company Main Bank Account,       0.00,"    -100,000.00",     0.00
+     05-07-2026 11:30:43,       01004203041353646254,Customer Deposit from Bank Account to 959*********;Customer Deposit from Bank Account from MM,Working Capital Deposit from Main Bank Account,"       650,000.00",    -0.00,"     650,000.00"
+     05-07-2026 11:31:45,       01004203061353693756,P2P Transfer to 959*********;P2P Transfer from 959*********,Owner Drawings - Profit Distribution,       0.00,"    -650,000.00",     0.00
+     05-07-2026 21:17:49,       01004203061384313936,P2P Transfer to 959*********;P2P Transfer from 959*********,Course Materials & Learning Resources,"       3,000.00",    -0.00,"     3,000.00"
+     06-07-2026 12:07:20,       01004204031406693443,Customer Withdraw to Bank Account to MM;Customer Withdraw to Bank Account from 959*********,Transfer to Company Main Bank Account,       0.00,"    -3,000.00",     0.00
+     12-07-2026 19:16:04,       01004210011720450911,Customer Deposit from Bank Account to 959*********;Customer Deposit from Bank Account from MM,Working Capital Deposit from Main Bank Account,"       3,000.00",    -0.00,"     3,000.00"
+     12-07-2026 19:16:32,       01004210031720477863,P2P Transfer to 959*********;P2P Transfer from 959*********,General Office Operating Expenses,       0.00,"    -3,000.00",     0.00
+     12-07-2026 19:34:51,       01004210081721540408,P2P Transfer to 959*********;P2P Transfer from 959*********,Course Materials & Learning Resources,"       3,000.00",    -0.00,"     3,000.00"
+     12-07-2026 19:53:03,       01004210051722581295,Customer Deposit from Bank Account to 959*********;Customer Deposit from Bank Account from MM,Working Capital Deposit from Main Bank Account,"       3,500.00",    -0.00,"     6,500.00"
+     12-07-2026 19:53:46,       01004210071722619767,P2P Transfer to 959*********;P2P Transfer from 959*********,General Office Operating Expenses,       0.00,"    -6,500.00",     0.00
+     12-07-2026 20:15:20,       01004210021723819912,Customer Deposit from Bank Account to 959*********;Customer Deposit from Bank Account from MM,Working Capital Deposit from Main Bank Account,       500.00,    -0.00,     500.00
+     12-07-2026 20:16:46,       01004210041723901384,P2P Transfer to 959*********;P2P Transfer from 959*********,General Office Operating Expenses,       0.00,    -500.00,     0.00
+     15-07-2026 08:25:02,       01004213001834437730,Customer Deposit from Bank Account to 959*********;Customer Deposit from Bank Account from MM,Working Capital Deposit from Main Bank Account,"       39,208.09",    -0.00,"     39,208.09"
+     16-07-2026 10:24:50,       01004214051888332475,P2P Transfer to 959*********;P2P Transfer from 959*********,Course Fee - Power BI Masterclass,"       250,000.00",    -0.00,"     289,208.09"
+     16-07-2026 19:05:16,       01004214021914157262,Customer Withdraw to Bank Account to MM;Customer Withdraw to Bank Account from 959*********,Transfer to Company Main Bank Account,       0.00,"    -289,208.09",     0.00
+     18-07-2026 11:36:02,       01004216091989586549,P2P Transfer to 959*********;P2P Transfer from 959*******,Course Fee - Power BI Masterclass,"       250,000.00",    -0.00,"     250,000.00"
+     18-07-2026 21:55:22,       01004216090019542159,P2P Transfer to 959*********;P2P Transfer from 959*********,Course Fee - Power Query Automation,"       175,000.00",    -0.00,"     425,000.00"
+     19-07-2026 09:43:27,       01004217070031985307,Customer Withdraw to Bank Account to MM;Customer Withdraw to Bank Account from 959*********,Transfer to Company Main Bank Account,       0.00,"    -425,000.00",     0.00
+     25-07-2026 14:16:31,       01004223010327703871,P2P Transfer to 959*********;P2P Transfer from 959*********,Course Fee - Power BI Masterclass,"       250,000.00",    -0.00,"     250,000.00"
+     25-07-2026 17:17:41,       01004223060335521766,Customer Withdraw to Bank Account to MM;Customer Withdraw to Bank Account from 959*********,Transfer to Company Main Bank Account,       0.00,"    -250,000.00",     0.00
+     26-07-2026 20:25:38,       01004224040388388464,P2P Transfer to 959*********;P2P Transfer from 959*********,Course Materials & Video Tutorials,"       10,000.00",    -0.00,"     10,000.00"
+     28-07-2026 18:28:14,       01004226060472215886,P2P Transfer to 959*********;P2P Transfer from 959*********,Course Fee - Power BI Masterclass,"       250,000.00",    -0.00,"     260,000.00"
+     28-07-2026 18:47:21,       01004226000473217500,Customer Withdraw to Bank Account to MM;Customer Withdraw to Bank Account from 959*********,Transfer to Company Main Bank Account,       0.00,"    -260,000.00",     0.00
+     28-07-2026 19:17:00,       01004226080474834248,P2P Transfer to 959*********;P2P Transfer from 959*********,Course Materials & Video Tutorials,"       30,000.00",    -0.00,"     30,000.00"
+     29-07-2026 20:00:20,       01004227030521136633,Customer Deposit from Bank Account to 959*********;Customer Deposit from Bank Account from MM,Working Capital Deposit from Main Bank Account,"       40,000.00",    -0.00,"     70,000.00"
+     29-07-2026 20:02:20,       01004227060521236296,P2P Transfer to 959*********;P2P Transfer from 959*********,Staff Uniform & Office Maintenance Supplies,       0.00,"    -70,000.00",     0.00
+     30-07-2026 09:34:12,       01004228080537344058,P2P Transfer to 959*********;P2P Transfer from 959*********,Course Materials & Video Tutorials,"       14,000.00",    -0.00,"     14,000.00"
+     30-07-2026 13:53:31,       01004228000549357930,Customer Deposit from Bank Account to 959*********;Customer Deposit from Bank Account from MM,Working Capital Deposit from Main Bank Account,"       50,000.00",    -0.00,"     64,000.00"
+     30-07-2026 13:56:26,       01004228020549488552,P2P Transfer to 959*********;P2P Transfer from 959*********,Office Refreshments & Staff Meals,       0.00,"    -40,000.00","     24,000.00"
+     30-07-2026 19:43:49,       01004228050566334425,Customer Withdraw to Bank Account to MM;Customer Withdraw to Bank Account from 959*********,Transfer to Company Main Bank Account,       0.00,"    -24,000.00",     0.00
+     30-07-2026 21:25:34,       01004228060571371336,Customer Deposit from Bank Account to 959*********;Customer Deposit from Bank Account from MM,Working Capital Deposit from Main Bank Account,"       20,000.00",    -0.00,"     20,000.00"
+     30-07-2026 21:27:12,       01004228080571431918,P2P Transfer to 959*********;P2P Transfer from 959*********,Office Refreshments & Staff Meals,       0.00,"    -20,000.00",     0.00
+     31-07-2026 13:49:55,       01004229020597254482,P2P Transfer to 959*********;P2P Transfer from 959*********,Course Fee - Excel for Business Management,"       50,000.00",    -0.00,"     50,000.00"
+     31-07-2026 14:03:59,       01004229080597936628,P2P Transfer to 959*********;P2P Transfer from 959*********,Course Fee - Power Query Automation,"       106,000.00",    -0.00,"     156,000.00"
+     31-07-2026 14:48:02,       01004229090600079999,P2P Transfer to 959*********;P2P Transfer from 959*********,Course Fee - Power Query Automation,"       100,000.00",    -0.00,"     256,000.00"
+,,          Closing Balance,,,,"     256,000.00"
+,,          Credit Total,,"      2,957,208.09",,
+,,          Debit Total,,,"    -2,701,208.09",
+,,,,,,
+Thank you for using KBZPay,,,,,,
+Customers are responsible for verifying the accuracy of transaction records. Please immediately report to KBZPay if any discrepancies found on your statement.,,,,,,
+This is a auto-generated document and no further signature is required.,,,,,,
